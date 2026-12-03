@@ -1,0 +1,4 @@
+nltk==3.9.2
+rouge-score==0.1.2
+pycocoevalcap==1.2
+numpy==2.2.6

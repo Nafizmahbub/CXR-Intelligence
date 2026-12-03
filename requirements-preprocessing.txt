@@ -1,0 +1,11 @@
+# Separate CPU notebook environment. These are direct dependencies, not a
+# reconstruction of the historical preprocessing environment's exact versions.
+jupyterlab
+ipykernel
+numpy
+pandas
+Pillow
+opencv-python
+matplotlib
+scikit-learn
+tqdm

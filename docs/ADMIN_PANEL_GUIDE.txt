@@ -1,0 +1,41 @@
+CXR Intelligence - Admin panel and GPU access
+
+Sign in with an active administrator account. Admin accounts open Overview;
+ordinary users open the Research workspace.
+
+Pages
+1. Overview: account/session counts, request history, RAM and process status.
+2. Users & sessions: create accounts, edit display names, assign roles,
+   deactivate/reactivate accounts, reset passwords, unlock accounts and end sessions.
+3. Models: review checkpoint status and enable/disable choices for new requests.
+4. GPU connection: save and test the shared Kaggle URL and session password.
+5. Activity logs: review recent inference outcomes and administrative changes.
+6. Research workspace: upload an X-ray, choose an enabled model and view output.
+
+Account access
+Choose a user, change Account is active or Role, confirm and Save account.
+Deactivation preserves the account and revokes its sessions; there is no permanent
+account-delete control. Password resets and role changes also revoke sessions.
+The system protects the current administrator and the last active admin account.
+New passwords must contain 8-1024 characters.
+
+GPU connection
+The hybrid model uses a running Kaggle GPU service exposed over HTTPS. Supported
+Gradio or ngrok URLs can be entered. Save the shared URL and password, then select
+Test saved connection. This checks authentication and /predict, not model inference.
+An active user can instead enable Use my own Kaggle connection in the workspace
+and enter a personal session URL/password. This does not overwrite shared settings.
+Use the Gradio session password, never an ngrok authtoken, as the website password.
+The notebook and tunnel must stay running. Connection support alone does not prove
+an external service is currently reachable.
+
+Privacy and logs
+The shared GPU password is encrypted for the local Windows account. Administrative
+and inference logs omit uploaded images, generated report text, passwords and tokens.
+An interrupted request can remain marked running in history after a server restart.
+
+Local account utilities
+Prefer this Admin panel to USER_SETTINGS.py and UPDATE_USERS.bat. Those older
+utilities are retained, but their settings are not updated by the Admin panel.
+Historical backups were moved outside the project; see the root README for the archive location.
+

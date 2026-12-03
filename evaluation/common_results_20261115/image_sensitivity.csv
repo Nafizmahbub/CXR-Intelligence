@@ -1,0 +1,4 @@
+﻿model_folder,split,cases,unique_correct_reports,unchanged_repeat,unchanged_shuffled,unchanged_zero,empty_outputs
+densenet121_qwen3b,dev,16,2,1.0,0.75,0.0,0
+swintiny_qwen3b,dev,16,1,1.0,1.0,1.0,0
+biovilt_qwen3b,dev,16,1,1.0,1.0,1.0,0

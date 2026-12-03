@@ -1,0 +1,40 @@
+{
+  "status": "scoring protocol fixed before this evaluator run; existing results already known",
+  "normalization": "lowercase and collapse whitespace; full reference, no truncation",
+  "BLEU": "NLTK corpus BLEU, cumulative uniform 1..4-gram weights, method1 smoothing; whitespace tokens",
+  "METEOR": "NLTK per-report mean; whitespace tokens, default Porter stemming and English WordNet synonyms",
+  "ROUGE": "rouge-score default alphanumeric tokenizer, Porter stemming; macro mean F1 for ROUGE-1/2/L",
+  "CIDEr": "pycocoevalcap Cider(n=4,sigma=6), clipped TF-IDF cosine and length penalty; library scale, no x100; whitespace tokens, no PTB/Java tokenizer. Implementation includes CIDEr-D-style clipping/penalty.",
+  "bootstrap": "1000 paired report-level resamples; seed 20261115; percentile 95% CI for mean METEOR/ROUGE/CIDEr and pairwise differences. CIDEr IDF fixed to full 765-reference corpus. No BLEU CI calculated. No multiple-comparison correction; exploratory.",
+  "ranking": "No composite overall rank or website badges assigned. Per-metric order only; no primary metric chosen after inspecting scores.",
+  "sources": {
+    "BLEU": "https://www.nltk.org/api/nltk.translate.bleu_score.html",
+    "METEOR": "https://www.nltk.org/api/nltk.translate.meteor_score.html",
+    "ROUGE": "https://github.com/google-research/google-research/tree/master/rouge",
+    "CIDEr": "https://github.com/salaniz/pycocoevalcap/tree/master/pycocoevalcap/cider"
+  },
+  "versions": {
+    "nltk": "3.9.2",
+    "rouge-score": "0.1.2",
+    "pycocoevalcap": "1.2",
+    "numpy": "2.2.6"
+  },
+  "python": "3.12.6",
+  "evaluator_sha256": "451d4ad2fe715fa7ba848d9da2ad2eaa98c60e2a18fddd3fe76f00619c20f2b5",
+  "input_sha256": {
+    "data\\biomedclip_distilgpt2\\test_predictions (1).csv": "4746c7c93d2eb8e9b02d64f8cd4b4f8fe880120535dfa583169f7b3a8d9a8f9b",
+    "data\\biomedclip_qwen3b\\test_predictions.csv": "d09b34184b0c6f93e71631b4a043963e824c2df9af72a9e002331c23a3f5e7fa",
+    "data\\convnextv2_qwen3b\\test_predictions.csv": "45788d7c1a391a5bb79d8d4e8cc77335aa01d6ebd0933f147504783f78ce3391",
+    "data\\model3_final_test_predictions.csv": "6dc8831531d482e96a215b9315b136fbd6fd4bbd27c3cdc875542a586646de8f",
+    "data\\resnet50_qwen3b\\test_predictions.csv": "71ce3ac7da43eb416b691a6846343b49f31cf51e3f8b6a3fa5ab1f564ad555ce",
+    "data\\densenet121_qwen3b\\test_predictions.csv": "bc2158bfbc373fa2593a97aafda9420e2f976de85e07b76649cb12a8c67ad3e0",
+    "data\\swintiny_qwen3b\\test_predictions.csv": "71ce3ac7da43eb416b691a6846343b49f31cf51e3f8b6a3fa5ab1f564ad555ce",
+    "data\\biovilt_qwen3b\\test_predictions.csv": "71ce3ac7da43eb416b691a6846343b49f31cf51e3f8b6a3fa5ab1f564ad555ce"
+  },
+  "reference_manifest_sha256": "37dfef7e91add774f1b8c424e457daa0fe2e9a5c37880d8aa0e5e16df089da3d",
+  "created_utc": "2026-11-14T19:19:31.396595+00:00",
+  "wordnet_resources": {
+    "evaluation\\nltk_data\\corpora\\omw-1.4.zip": "3b941e664852f3297b6040236626065796a2aaf7d7f9eec8779a3beaa1096c2d",
+    "evaluation\\nltk_data\\corpora\\wordnet.zip": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59"
+  }
+}

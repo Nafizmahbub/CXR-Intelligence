@@ -1,0 +1,22 @@
+{
+  "tests_passed": 4,
+  "models": 8,
+  "reports_per_model": 765,
+  "per_report_rows": 6120,
+  "source_files_match_backup": true,
+  "website_ranking_changed": false,
+  "artifact_sha256": {
+    "comparison.csv": "f01c35fec6e3b6e2dbfc712d0619f885506f02ebeca4de9799fea84bc57d0b00",
+    "confidence_intervals.csv": "7603fd37bfcef01db62c764911d41f9de0167cc09695fc8ce90b40e7019b2e69",
+    "environment_lock.txt": "85cb51bb12f702c36937bbf0115e390e7c506f4d351c6e8ad06576cbb8698247",
+    "FINDINGS.md": "1d5c3195b2d18d35fcb7f92b05fabce6170e0201994437b74c4894fd7c495001",
+    "historical_metric_deltas.csv": "8ece15836db03340b2205e11f57ceb01cf78440c26897b2808b6e70c5605a5f1",
+    "image_sensitivity.csv": "90feb8916740553a261ae9f921e36707a3dccebfcd966ea2776df3ccf975b999",
+    "paired_differences.csv": "d3d0ed6a428db9be22be15367b378e139d328b17bb111085442d67865ad5d232",
+    "per_report_scores.csv": "291b69cca10e55ce780937e0210732c25cd675a2147840a2675d7b77c72770c5",
+    "protocol.json": "6103af06e41fc2d99d17b9827f00c0c04f6568dd18a158d758255742cc71629f",
+    "README.md": "6d5a42e7eb0e9e03bcb8767aa6c6abc5a4ce1c14b443d74be956cea8d3b4c125",
+    "results.json": "fec9ff229d99b0142d23340cea35ec7c8f08074c4d93e0da483c63ada528b7ea",
+    "subgroup_scores.csv": "4fe6457ee282b31e2d145756b04527e785efd895c1f3d76bd964080e6356432a"
+  }
+}

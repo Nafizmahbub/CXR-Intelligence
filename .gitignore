@@ -1,0 +1,56 @@
+# Local environments and generated Python files
+.venv/
+.evalvenv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.cache/
+/tests/tmp*/
+
+# Runtime data, large model artifacts and historical backups
+/models/
+/data/
+/backups/
+/archive/
+/evaluation/kaggle_inputs/
+/evaluation/nltk_data/
+*.sqlite3*
+*.db
+
+# Private local credentials and configuration
+/DEMO_CREDENTIALS.txt
+/USER_SETTINGS.py
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS/editor temporary files
+Thumbs.db
+desktop.ini
+~$*
+*.log
+
+# Separate research environments and local dataset packaging
+.prepvenv/
+.venv-*/
+/Preprocessing_Pipeline/
+*.zip
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# Local demo images/provenance: obtain dataset samples separately
+/uploads/
+/docs/demo_images_20261128.json
+
+# Historical machine-specific audit exports (retain locally)
+/evaluation/*audit*.json
+/evaluation/*diversity*.json

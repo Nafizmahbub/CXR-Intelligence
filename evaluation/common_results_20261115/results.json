@@ -1,0 +1,536 @@
+{
+  "comparison": [
+    {
+      "model": "BioMedCLIP + DistilGPT2",
+      "BLEU-1": 0.16360552504611087,
+      "BLEU-2": 0.09808674560357646,
+      "BLEU-3": 0.06681984060188544,
+      "BLEU-4": 0.0497515764545534,
+      "METEOR": 0.18198834007718945,
+      "ROUGE-1-F1": 0.3278077674817612,
+      "ROUGE-2-F1": 0.11898309381197017,
+      "ROUGE-L-F1": 0.26182346507226006,
+      "CIDEr": 0.2646362441729566,
+      "reports": 765,
+      "unique_reports": 54,
+      "empty_reports": 0,
+      "unique_ratio": 0.07058823529411765,
+      "duplicate_fraction": 0.9294117647058824,
+      "dominant_report_fraction": 0.4326797385620915
+    },
+    {
+      "model": "BioMedCLIP + Qwen-3B",
+      "BLEU-1": 0.2565454749646068,
+      "BLEU-2": 0.14423087527112752,
+      "BLEU-3": 0.09096122284599979,
+      "BLEU-4": 0.060033727082965976,
+      "METEOR": 0.21673240910259897,
+      "ROUGE-1-F1": 0.38604507610476807,
+      "ROUGE-2-F1": 0.131071087497454,
+      "ROUGE-L-F1": 0.2757108532208838,
+      "CIDEr": 0.15591911519641927,
+      "reports": 765,
+      "unique_reports": 1,
+      "empty_reports": 0,
+      "unique_ratio": 0.00130718954248366,
+      "duplicate_fraction": 0.9986928104575163,
+      "dominant_report_fraction": 1.0
+    },
+    {
+      "model": "ConvNeXtV2 + Qwen-3B",
+      "BLEU-1": 0.2514893001242879,
+      "BLEU-2": 0.13780165320816576,
+      "BLEU-3": 0.08263136126048895,
+      "BLEU-4": 0.05428881219172846,
+      "METEOR": 0.21669193600005884,
+      "ROUGE-1-F1": 0.37463802079861236,
+      "ROUGE-2-F1": 0.11782770596047464,
+      "ROUGE-L-F1": 0.26987682508847693,
+      "CIDEr": 0.16215215203291203,
+      "reports": 765,
+      "unique_reports": 4,
+      "empty_reports": 0,
+      "unique_ratio": 0.00522875816993464,
+      "duplicate_fraction": 0.9947712418300654,
+      "dominant_report_fraction": 0.3908496732026144
+    },
+    {
+      "model": "ConvNeXtV2 + MaxViT + Qwen-3B",
+      "BLEU-1": 0.28446738448769754,
+      "BLEU-2": 0.1596695911079427,
+      "BLEU-3": 0.09991278919818879,
+      "BLEU-4": 0.06475280178152902,
+      "METEOR": 0.23174569187540747,
+      "ROUGE-1-F1": 0.38907633520311957,
+      "ROUGE-2-F1": 0.13345742623934762,
+      "ROUGE-L-F1": 0.2820828521057918,
+      "CIDEr": 0.1711128693114433,
+      "reports": 765,
+      "unique_reports": 26,
+      "empty_reports": 0,
+      "unique_ratio": 0.03398692810457516,
+      "duplicate_fraction": 0.9660130718954248,
+      "dominant_report_fraction": 0.4300653594771242
+    },
+    {
+      "model": "ResNet50 + Qwen-3B",
+      "BLEU-1": 0.13172615455229036,
+      "BLEU-2": 0.07773862347104844,
+      "BLEU-3": 0.05107755874274783,
+      "BLEU-4": 0.03642464117663006,
+      "METEOR": 0.1802982630332151,
+      "ROUGE-1-F1": 0.34364538605136635,
+      "ROUGE-2-F1": 0.11938808989937143,
+      "ROUGE-L-F1": 0.2715510981862471,
+      "CIDEr": 0.1490137081906211,
+      "reports": 765,
+      "unique_reports": 1,
+      "empty_reports": 0,
+      "unique_ratio": 0.00130718954248366,
+      "duplicate_fraction": 0.9986928104575163,
+      "dominant_report_fraction": 1.0
+    },
+    {
+      "model": "DenseNet121 + Qwen-3B",
+      "BLEU-1": 0.15135870179885375,
+      "BLEU-2": 0.08687329159620014,
+      "BLEU-3": 0.05318470751535905,
+      "BLEU-4": 0.03555889020380757,
+      "METEOR": 0.17832904473011732,
+      "ROUGE-1-F1": 0.3395509934192139,
+      "ROUGE-2-F1": 0.10702456098723634,
+      "ROUGE-L-F1": 0.2609851566073699,
+      "CIDEr": 0.1005171643707359,
+      "reports": 765,
+      "unique_reports": 2,
+      "empty_reports": 0,
+      "unique_ratio": 0.00261437908496732,
+      "duplicate_fraction": 0.9973856209150327,
+      "dominant_report_fraction": 0.8405228758169935
+    },
+    {
+      "model": "Swin-Tiny + Qwen-3B",
+      "BLEU-1": 0.13172615455229036,
+      "BLEU-2": 0.07773862347104844,
+      "BLEU-3": 0.05107755874274783,
+      "BLEU-4": 0.03642464117663006,
+      "METEOR": 0.1802982630332151,
+      "ROUGE-1-F1": 0.34364538605136635,
+      "ROUGE-2-F1": 0.11938808989937143,
+      "ROUGE-L-F1": 0.2715510981862471,
+      "CIDEr": 0.1490137081906211,
+      "reports": 765,
+      "unique_reports": 1,
+      "empty_reports": 0,
+      "unique_ratio": 0.00130718954248366,
+      "duplicate_fraction": 0.9986928104575163,
+      "dominant_report_fraction": 1.0
+    },
+    {
+      "model": "BioViL-T + Qwen-3B",
+      "BLEU-1": 0.13172615455229036,
+      "BLEU-2": 0.07773862347104844,
+      "BLEU-3": 0.05107755874274783,
+      "BLEU-4": 0.03642464117663006,
+      "METEOR": 0.1802982630332151,
+      "ROUGE-1-F1": 0.34364538605136635,
+      "ROUGE-2-F1": 0.11938808989937143,
+      "ROUGE-L-F1": 0.2715510981862471,
+      "CIDEr": 0.1490137081906211,
+      "reports": 765,
+      "unique_reports": 1,
+      "empty_reports": 0,
+      "unique_ratio": 0.00130718954248366,
+      "duplicate_fraction": 0.9986928104575163,
+      "dominant_report_fraction": 1.0
+    }
+  ],
+  "per_metric_order": {
+    "BLEU-1": [
+      {
+        "model": "ConvNeXtV2 + MaxViT + Qwen-3B",
+        "score": 0.28446738448769754
+      },
+      {
+        "model": "BioMedCLIP + Qwen-3B",
+        "score": 0.2565454749646068
+      },
+      {
+        "model": "ConvNeXtV2 + Qwen-3B",
+        "score": 0.2514893001242879
+      },
+      {
+        "model": "BioMedCLIP + DistilGPT2",
+        "score": 0.16360552504611087
+      },
+      {
+        "model": "DenseNet121 + Qwen-3B",
+        "score": 0.15135870179885375
+      },
+      {
+        "model": "ResNet50 + Qwen-3B",
+        "score": 0.13172615455229036
+      },
+      {
+        "model": "Swin-Tiny + Qwen-3B",
+        "score": 0.13172615455229036
+      },
+      {
+        "model": "BioViL-T + Qwen-3B",
+        "score": 0.13172615455229036
+      }
+    ],
+    "BLEU-2": [
+      {
+        "model": "ConvNeXtV2 + MaxViT + Qwen-3B",
+        "score": 0.1596695911079427
+      },
+      {
+        "model": "BioMedCLIP + Qwen-3B",
+        "score": 0.14423087527112752
+      },
+      {
+        "model": "ConvNeXtV2 + Qwen-3B",
+        "score": 0.13780165320816576
+      },
+      {
+        "model": "BioMedCLIP + DistilGPT2",
+        "score": 0.09808674560357646
+      },
+      {
+        "model": "DenseNet121 + Qwen-3B",
+        "score": 0.08687329159620014
+      },
+      {
+        "model": "ResNet50 + Qwen-3B",
+        "score": 0.07773862347104844
+      },
+      {
+        "model": "Swin-Tiny + Qwen-3B",
+        "score": 0.07773862347104844
+      },
+      {
+        "model": "BioViL-T + Qwen-3B",
+        "score": 0.07773862347104844
+      }
+    ],
+    "BLEU-3": [
+      {
+        "model": "ConvNeXtV2 + MaxViT + Qwen-3B",
+        "score": 0.09991278919818879
+      },
+      {
+        "model": "BioMedCLIP + Qwen-3B",
+        "score": 0.09096122284599979
+      },
+      {
+        "model": "ConvNeXtV2 + Qwen-3B",
+        "score": 0.08263136126048895
+      },
+      {
+        "model": "BioMedCLIP + DistilGPT2",
+        "score": 0.06681984060188544
+      },
+      {
+        "model": "DenseNet121 + Qwen-3B",
+        "score": 0.05318470751535905
+      },
+      {
+        "model": "ResNet50 + Qwen-3B",
+        "score": 0.05107755874274783
+      },
+      {
+        "model": "Swin-Tiny + Qwen-3B",
+        "score": 0.05107755874274783
+      },
+      {
+        "model": "BioViL-T + Qwen-3B",
+        "score": 0.05107755874274783
+      }
+    ],
+    "BLEU-4": [
+      {
+        "model": "ConvNeXtV2 + MaxViT + Qwen-3B",
+        "score": 0.06475280178152902
+      },
+      {
+        "model": "BioMedCLIP + Qwen-3B",
+        "score": 0.060033727082965976
+      },
+      {
+        "model": "ConvNeXtV2 + Qwen-3B",
+        "score": 0.05428881219172846
+      },
+      {
+        "model": "BioMedCLIP + DistilGPT2",
+        "score": 0.0497515764545534
+      },
+      {
+        "model": "ResNet50 + Qwen-3B",
+        "score": 0.03642464117663006
+      },
+      {
+        "model": "Swin-Tiny + Qwen-3B",
+        "score": 0.03642464117663006
+      },
+      {
+        "model": "BioViL-T + Qwen-3B",
+        "score": 0.03642464117663006
+      },
+      {
+        "model": "DenseNet121 + Qwen-3B",
+        "score": 0.03555889020380757
+      }
+    ],
+    "METEOR": [
+      {
+        "model": "ConvNeXtV2 + MaxViT + Qwen-3B",
+        "score": 0.23174569187540747
+      },
+      {
+        "model": "BioMedCLIP + Qwen-3B",
+        "score": 0.21673240910259897
+      },
+      {
+        "model": "ConvNeXtV2 + Qwen-3B",
+        "score": 0.21669193600005884
+      },
+      {
+        "model": "BioMedCLIP + DistilGPT2",
+        "score": 0.18198834007718945
+      },
+      {
+        "model": "ResNet50 + Qwen-3B",
+        "score": 0.1802982630332151
+      },
+      {
+        "model": "Swin-Tiny + Qwen-3B",
+        "score": 0.1802982630332151
+      },
+      {
+        "model": "BioViL-T + Qwen-3B",
+        "score": 0.1802982630332151
+      },
+      {
+        "model": "DenseNet121 + Qwen-3B",
+        "score": 0.17832904473011732
+      }
+    ],
+    "ROUGE-1-F1": [
+      {
+        "model": "ConvNeXtV2 + MaxViT + Qwen-3B",
+        "score": 0.38907633520311957
+      },
+      {
+        "model": "BioMedCLIP + Qwen-3B",
+        "score": 0.38604507610476807
+      },
+      {
+        "model": "ConvNeXtV2 + Qwen-3B",
+        "score": 0.37463802079861236
+      },
+      {
+        "model": "ResNet50 + Qwen-3B",
+        "score": 0.34364538605136635
+      },
+      {
+        "model": "Swin-Tiny + Qwen-3B",
+        "score": 0.34364538605136635
+      },
+      {
+        "model": "BioViL-T + Qwen-3B",
+        "score": 0.34364538605136635
+      },
+      {
+        "model": "DenseNet121 + Qwen-3B",
+        "score": 0.3395509934192139
+      },
+      {
+        "model": "BioMedCLIP + DistilGPT2",
+        "score": 0.3278077674817612
+      }
+    ],
+    "ROUGE-2-F1": [
+      {
+        "model": "ConvNeXtV2 + MaxViT + Qwen-3B",
+        "score": 0.13345742623934762
+      },
+      {
+        "model": "BioMedCLIP + Qwen-3B",
+        "score": 0.131071087497454
+      },
+      {
+        "model": "ResNet50 + Qwen-3B",
+        "score": 0.11938808989937143
+      },
+      {
+        "model": "Swin-Tiny + Qwen-3B",
+        "score": 0.11938808989937143
+      },
+      {
+        "model": "BioViL-T + Qwen-3B",
+        "score": 0.11938808989937143
+      },
+      {
+        "model": "BioMedCLIP + DistilGPT2",
+        "score": 0.11898309381197017
+      },
+      {
+        "model": "ConvNeXtV2 + Qwen-3B",
+        "score": 0.11782770596047464
+      },
+      {
+        "model": "DenseNet121 + Qwen-3B",
+        "score": 0.10702456098723634
+      }
+    ],
+    "ROUGE-L-F1": [
+      {
+        "model": "ConvNeXtV2 + MaxViT + Qwen-3B",
+        "score": 0.2820828521057918
+      },
+      {
+        "model": "BioMedCLIP + Qwen-3B",
+        "score": 0.2757108532208838
+      },
+      {
+        "model": "ResNet50 + Qwen-3B",
+        "score": 0.2715510981862471
+      },
+      {
+        "model": "Swin-Tiny + Qwen-3B",
+        "score": 0.2715510981862471
+      },
+      {
+        "model": "BioViL-T + Qwen-3B",
+        "score": 0.2715510981862471
+      },
+      {
+        "model": "ConvNeXtV2 + Qwen-3B",
+        "score": 0.26987682508847693
+      },
+      {
+        "model": "BioMedCLIP + DistilGPT2",
+        "score": 0.26182346507226006
+      },
+      {
+        "model": "DenseNet121 + Qwen-3B",
+        "score": 0.2609851566073699
+      }
+    ],
+    "CIDEr": [
+      {
+        "model": "BioMedCLIP + DistilGPT2",
+        "score": 0.2646362441729566
+      },
+      {
+        "model": "ConvNeXtV2 + MaxViT + Qwen-3B",
+        "score": 0.1711128693114433
+      },
+      {
+        "model": "ConvNeXtV2 + Qwen-3B",
+        "score": 0.16215215203291203
+      },
+      {
+        "model": "BioMedCLIP + Qwen-3B",
+        "score": 0.15591911519641927
+      },
+      {
+        "model": "ResNet50 + Qwen-3B",
+        "score": 0.1490137081906211
+      },
+      {
+        "model": "Swin-Tiny + Qwen-3B",
+        "score": 0.1490137081906211
+      },
+      {
+        "model": "BioViL-T + Qwen-3B",
+        "score": 0.1490137081906211
+      },
+      {
+        "model": "DenseNet121 + Qwen-3B",
+        "score": 0.1005171643707359
+      }
+    ]
+  },
+  "identical_prediction_groups": [
+    [
+      "ResNet50 + Qwen-3B",
+      "Swin-Tiny + Qwen-3B",
+      "BioViL-T + Qwen-3B"
+    ]
+  ],
+  "image_sensitivity": [
+    {
+      "model_folder": "densenet121_qwen3b",
+      "split": "dev",
+      "cases": 16,
+      "unique_correct_reports": 2,
+      "unchanged_repeat": 1.0,
+      "unchanged_shuffled": 0.75,
+      "unchanged_zero": 0.0,
+      "empty_outputs": 0
+    },
+    {
+      "model_folder": "swintiny_qwen3b",
+      "split": "dev",
+      "cases": 16,
+      "unique_correct_reports": 1,
+      "unchanged_repeat": 1.0,
+      "unchanged_shuffled": 1.0,
+      "unchanged_zero": 1.0,
+      "empty_outputs": 0
+    },
+    {
+      "model_folder": "biovilt_qwen3b",
+      "split": "dev",
+      "cases": 16,
+      "unique_correct_reports": 1,
+      "unchanged_repeat": 1.0,
+      "unchanged_shuffled": 1.0,
+      "unchanged_zero": 1.0,
+      "empty_outputs": 0
+    }
+  ],
+  "protocol": {
+    "status": "scoring protocol fixed before this evaluator run; existing results already known",
+    "normalization": "lowercase and collapse whitespace; full reference, no truncation",
+    "BLEU": "NLTK corpus BLEU, cumulative uniform 1..4-gram weights, method1 smoothing; whitespace tokens",
+    "METEOR": "NLTK per-report mean; whitespace tokens, default Porter stemming and English WordNet synonyms",
+    "ROUGE": "rouge-score default alphanumeric tokenizer, Porter stemming; macro mean F1 for ROUGE-1/2/L",
+    "CIDEr": "pycocoevalcap Cider(n=4,sigma=6), clipped TF-IDF cosine and length penalty; library scale, no x100; whitespace tokens, no PTB/Java tokenizer. Implementation includes CIDEr-D-style clipping/penalty.",
+    "bootstrap": "1000 paired report-level resamples; seed 20261115; percentile 95% CI for mean METEOR/ROUGE/CIDEr and pairwise differences. CIDEr IDF fixed to full 765-reference corpus. No BLEU CI calculated. No multiple-comparison correction; exploratory.",
+    "ranking": "No composite overall rank or website badges assigned. Per-metric order only; no primary metric chosen after inspecting scores.",
+    "sources": {
+      "BLEU": "https://www.nltk.org/api/nltk.translate.bleu_score.html",
+      "METEOR": "https://www.nltk.org/api/nltk.translate.meteor_score.html",
+      "ROUGE": "https://github.com/google-research/google-research/tree/master/rouge",
+      "CIDEr": "https://github.com/salaniz/pycocoevalcap/tree/master/pycocoevalcap/cider"
+    },
+    "versions": {
+      "nltk": "3.9.2",
+      "rouge-score": "0.1.2",
+      "pycocoevalcap": "1.2",
+      "numpy": "2.2.6"
+    },
+    "python": "3.12.6",
+    "evaluator_sha256": "451d4ad2fe715fa7ba848d9da2ad2eaa98c60e2a18fddd3fe76f00619c20f2b5",
+    "input_sha256": {
+      "data\\biomedclip_distilgpt2\\test_predictions (1).csv": "4746c7c93d2eb8e9b02d64f8cd4b4f8fe880120535dfa583169f7b3a8d9a8f9b",
+      "data\\biomedclip_qwen3b\\test_predictions.csv": "d09b34184b0c6f93e71631b4a043963e824c2df9af72a9e002331c23a3f5e7fa",
+      "data\\convnextv2_qwen3b\\test_predictions.csv": "45788d7c1a391a5bb79d8d4e8cc77335aa01d6ebd0933f147504783f78ce3391",
+      "data\\model3_final_test_predictions.csv": "6dc8831531d482e96a215b9315b136fbd6fd4bbd27c3cdc875542a586646de8f",
+      "data\\resnet50_qwen3b\\test_predictions.csv": "71ce3ac7da43eb416b691a6846343b49f31cf51e3f8b6a3fa5ab1f564ad555ce",
+      "data\\densenet121_qwen3b\\test_predictions.csv": "bc2158bfbc373fa2593a97aafda9420e2f976de85e07b76649cb12a8c67ad3e0",
+      "data\\swintiny_qwen3b\\test_predictions.csv": "71ce3ac7da43eb416b691a6846343b49f31cf51e3f8b6a3fa5ab1f564ad555ce",
+      "data\\biovilt_qwen3b\\test_predictions.csv": "71ce3ac7da43eb416b691a6846343b49f31cf51e3f8b6a3fa5ab1f564ad555ce"
+    },
+    "reference_manifest_sha256": "37dfef7e91add774f1b8c424e457daa0fe2e9a5c37880d8aa0e5e16df089da3d",
+    "created_utc": "2026-11-14T19:19:31.396595+00:00",
+    "wordnet_resources": {
+      "evaluation\\nltk_data\\corpora\\omw-1.4.zip": "3b941e664852f3297b6040236626065796a2aaf7d7f9eec8779a3beaa1096c2d",
+      "evaluation\\nltk_data\\corpora\\wordnet.zip": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59"
+    }
+  },
+  "final_all_model_rank": null
+}
